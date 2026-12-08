@@ -10,12 +10,12 @@ The design document (3 pages) is in [`docs/design-document.pdf`](docs/design-doc
 
 Each member owns one part of the system and answers questions about it in the oral defense.
 
-| Member | ID | Area | Main files |
-|---|---|---|---|
-| Yassin Khaled Ahmed Abdelaziz Elsetohy | 64-10815 | Network, transport, heartbeat, server lifecycle | `server/app.py`, `server/netinfo.py`, `server/config.py`, `server/hub.py` (attach, detach, heartbeat), `client/js/transport/base.js` |
-| _Name 2_ | _ID 2_ | Protocol A: CHAT/1 over WebSocket | `server/protocols/chat1.py`, `server/protocols/ws_chat.py`, `client/js/transport/chat1.js`, `client/js/transport/ws.js` |
-| _Name 3_ | _ID 3_ | Protocol B: HTTP long-polling, no loss / no duplicates | `server/protocols/http_poll.py`, `server/storage.py` (messages), `client/js/transport/http.js`, `client/js/store.js` |
-| _Name 4_ | _ID 4_ | Registration, groups, metrics, performance evaluation | `server/auth.py`, `server/api.py`, `server/metrics.py`, `server/dashboard.py`, `bench/`, `docs/DESIGN.md` §5–7 |
+| Member | ID | Tutorial | Area | Main files |
+|---|---|---|---|---|
+| Yassin Khaled Ahmed Abdelaziz Elsetohy | 64-10815 | T10 | Network, transport, heartbeat, server lifecycle | `server/app.py`, `server/netinfo.py`, `server/config.py`, `server/hub.py` (attach, detach, heartbeat), `client/js/transport/base.js` |
+| Baraa Khaled Mohamed Gad Mohamed | 64-12893 | T12 | Protocol A: CHAT/1 over WebSocket | `server/protocols/chat1.py`, `server/protocols/ws_chat.py`, `client/js/transport/chat1.js`, `client/js/transport/ws.js` |
+| Youssef Amr Fayek Saed Mohamed Ahmed | 64-23059 | T11 | Protocol B: HTTP long-polling, no loss / no duplicates | `server/protocols/http_poll.py`, `server/storage.py` (messages), `client/js/transport/http.js`, `client/js/store.js` |
+| Kenzy Ali Omar Ali | 64-10226 | T23 | Registration, groups, metrics, performance evaluation | `server/auth.py`, `server/api.py`, `server/metrics.py`, `server/dashboard.py`, `bench/`, `docs/DESIGN.md` §5–7 |
 
 ## Features
 
