@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Server dashboard · LAN Chat</title>
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+  <header>
+    <h1>Server dashboard</h1>
+    <span id="stream-state" class="state">connecting…</span>
+  </header>
+
+  <main>
+    <section class="join card">
+      <img src="/qr.svg" alt="QR code with the join URL" width="150" height="150">
+      <div>
+        <h2>Join from a phone</h2>
+        <p>Connect to the same Wi-Fi or hotspot, then scan the code or open:</p>
+        <ul id="join-urls" class="urls"></ul>
+      </div>
+    </section>
+
+    <section class="tiles">
+      <div class="card tile"><span class="label">Active connections</span><span id="m-active" class="value">0</span><span id="m-active-split" class="sub"></span></div>
+      <div class="card tile"><span class="label">Online users</span><span id="m-users" class="value">0</span><span id="m-users-list" class="sub"></span></div>
+      <div class="card tile"><span class="label">Messages / s (in · out)</span><span id="m-msg-rate" class="value">0</span><span class="sub">5 s sliding window</span></div>
+      <div class="card tile"><span class="label">Throughput (in · out)</span><span id="m-byte-rate" class="value">0</span><span class="sub">bytes per second</span></div>
+      <div class="card tile"><span class="label">Avg round-trip time</span><span id="m-rtt" class="value">-</span><span class="sub">heartbeat ping → pong</span></div>
+      <div class="card tile"><span class="label">Avg server handling</span><span id="m-handling" class="value">-</span><span class="sub">receive → stored → fanned out</span></div>
+      <div class="card tile"><span class="label">Totals</span><span id="m-totals" class="value small"></span><span id="m-totals-sub" class="sub"></span></div>
+      <div class="card tile"><span class="label">Stored</span><span id="m-stored" class="value small"></span><span id="m-uptime" class="sub"></span></div>
+    </section>
+
+    <section class="card">
+      <h2>Connections</h2>
+      <table>
+        <thead><tr><th>User</th><th>Protocol</th><th>Address</th><th>Connected</th><th>Idle</th><th>RTT</th></tr></thead>
+        <tbody id="sessions"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Recent events</h2>
+      <ol id="events" class="events"></ol>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/dashboard.js"></script>
+</body>
+</html>

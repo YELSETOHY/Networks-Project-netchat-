@@ -1,0 +1,46 @@
+:root {
+  --accent: #0f766e;
+  --line: #e2e5e9;
+  --muted: #6b7380;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1c2430;
+  background: #f4f5f7;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.5rem;
+  background: var(--accent);
+  color: #fff;
+}
+header h1 { margin: 0; font-size: 1.3rem; }
+.state { font-size: 0.85rem; padding: 0.2rem 0.7rem; border-radius: 999px; background: rgb(255 255 255 / 0.2); }
+.state.live::before { content: "\25CF  "; color: #86efac; }
+
+main { padding: 1.25rem 1.5rem; display: grid; gap: 1rem; max-width: 1200px; margin: 0 auto; }
+h2 { margin: 0 0 0.6rem; font-size: 1rem; }
+
+.card { background: #fff; border-radius: 12px; padding: 1rem 1.2rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.06); }
+
+.join { display: flex; gap: 1.25rem; align-items: center; }
+.join p { margin: 0 0 0.4rem; color: var(--muted); }
+.urls { margin: 0; padding-left: 1.1rem; font-family: ui-monospace, monospace; font-size: 1.15rem; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.tile { display: flex; flex-direction: column; gap: 0.2rem; }
+.label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+.value { font-size: 1.8rem; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.value.small { font-size: 1.05rem; }
+.sub { font-size: 0.8rem; color: var(--muted); }
+
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); }
+th { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+
+.events { margin: 0; padding: 0; list-style: none; font-family: ui-monospace, monospace; font-size: 0.85rem; max-height: 260px; overflow-y: auto; }
+.events li { padding: 0.2rem 0; border-bottom: 1px dashed var(--line); }
