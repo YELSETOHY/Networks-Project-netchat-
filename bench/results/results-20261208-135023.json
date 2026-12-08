@@ -1,0 +1,264 @@
+{
+  "setup": {
+    "started": "2026-12-08 13:49",
+    "url": "http://127.0.0.1:8097",
+    "where": "same machine as the server (loopback)",
+    "size": 64,
+    "messages": 200,
+    "burst": 500,
+    "per_client": 20,
+    "interval": 0.05
+  },
+  "protocol": [
+    {
+      "protocol": "ws",
+      "latency_ms": {
+        "n": 200,
+        "mean": 0.49,
+        "median": 0.43,
+        "p95": 0.93,
+        "max": 2.46
+      },
+      "bytes_per_message": 318,
+      "payload_bytes": 64,
+      "burst_msgs_per_s": 2778
+    },
+    {
+      "protocol": "http",
+      "latency_ms": {
+        "n": 200,
+        "mean": 0.61,
+        "median": 0.56,
+        "p95": 0.84,
+        "max": 1.98
+      },
+      "bytes_per_message": 1083,
+      "payload_bytes": 64,
+      "burst_msgs_per_s": 2186
+    }
+  ],
+  "scale": [
+    {
+      "protocol": "ws",
+      "clients": 2,
+      "messages": 40,
+      "latency_ms": {
+        "n": 40,
+        "mean": 1.41,
+        "median": 1.35,
+        "p95": 1.72,
+        "max": 3.72
+      },
+      "throughput_msgs_per_s": 38.5
+    },
+    {
+      "protocol": "ws",
+      "clients": 8,
+      "messages": 160,
+      "latency_ms": {
+        "n": 160,
+        "mean": 4.68,
+        "median": 1.38,
+        "p95": 5.4,
+        "max": 71.49
+      },
+      "throughput_msgs_per_s": 143.5
+    },
+    {
+      "protocol": "ws",
+      "clients": 16,
+      "messages": 320,
+      "latency_ms": {
+        "n": 320,
+        "mean": 2.1,
+        "median": 1.75,
+        "p95": 5.47,
+        "max": 7.33
+      },
+      "throughput_msgs_per_s": 303.3
+    },
+    {
+      "protocol": "ws",
+      "clients": 32,
+      "messages": 640,
+      "latency_ms": {
+        "n": 640,
+        "mean": 2.05,
+        "median": 1.39,
+        "p95": 4.97,
+        "max": 9.1
+      },
+      "throughput_msgs_per_s": 600.8
+    },
+    {
+      "protocol": "ws",
+      "clients": 64,
+      "messages": 1280,
+      "latency_ms": {
+        "n": 1280,
+        "mean": 2.92,
+        "median": 2.02,
+        "p95": 7.45,
+        "max": 18.94
+      },
+      "throughput_msgs_per_s": 1168.1
+    },
+    {
+      "protocol": "http",
+      "clients": 2,
+      "messages": 40,
+      "latency_ms": {
+        "n": 40,
+        "mean": 2.27,
+        "median": 2.25,
+        "p95": 3.5,
+        "max": 3.94
+      },
+      "throughput_msgs_per_s": 38.1
+    },
+    {
+      "protocol": "http",
+      "clients": 8,
+      "messages": 160,
+      "latency_ms": {
+        "n": 160,
+        "mean": 3.7,
+        "median": 3.17,
+        "p95": 7.56,
+        "max": 8.62
+      },
+      "throughput_msgs_per_s": 149.8
+    },
+    {
+      "protocol": "http",
+      "clients": 16,
+      "messages": 320,
+      "latency_ms": {
+        "n": 320,
+        "mean": 5.49,
+        "median": 3.24,
+        "p95": 16.77,
+        "max": 53.23
+      },
+      "throughput_msgs_per_s": 296.8
+    },
+    {
+      "protocol": "http",
+      "clients": 32,
+      "messages": 640,
+      "latency_ms": {
+        "n": 640,
+        "mean": 5.42,
+        "median": 4.04,
+        "p95": 13.08,
+        "max": 52.52
+      },
+      "throughput_msgs_per_s": 590.1
+    },
+    {
+      "protocol": "http",
+      "clients": 64,
+      "messages": 1280,
+      "latency_ms": {
+        "n": 1280,
+        "mean": 13.94,
+        "median": 10.93,
+        "p95": 50.96,
+        "max": 68.46
+      },
+      "throughput_msgs_per_s": 1027.6
+    }
+  ],
+  "group": [
+    {
+      "members": 2,
+      "kind": "1:1 (baseline)",
+      "first_ms": {
+        "n": 50,
+        "mean": 0.27,
+        "median": 0.23,
+        "p95": 0.43,
+        "max": 1.14
+      },
+      "last_ms": {
+        "n": 50,
+        "mean": 0.27,
+        "median": 0.23,
+        "p95": 0.43,
+        "max": 1.14
+      }
+    },
+    {
+      "members": 4,
+      "kind": "group",
+      "first_ms": {
+        "n": 50,
+        "mean": 0.4,
+        "median": 0.34,
+        "p95": 1.03,
+        "max": 1.87
+      },
+      "last_ms": {
+        "n": 50,
+        "mean": 0.45,
+        "median": 0.39,
+        "p95": 1.1,
+        "max": 2.09
+      }
+    },
+    {
+      "members": 8,
+      "kind": "group",
+      "first_ms": {
+        "n": 50,
+        "mean": 0.44,
+        "median": 0.36,
+        "p95": 1.05,
+        "max": 1.86
+      },
+      "last_ms": {
+        "n": 50,
+        "mean": 0.55,
+        "median": 0.45,
+        "p95": 1.18,
+        "max": 1.95
+      }
+    },
+    {
+      "members": 16,
+      "kind": "group",
+      "first_ms": {
+        "n": 50,
+        "mean": 0.61,
+        "median": 0.54,
+        "p95": 1.28,
+        "max": 2.2
+      },
+      "last_ms": {
+        "n": 50,
+        "mean": 0.88,
+        "median": 0.83,
+        "p95": 1.56,
+        "max": 2.44
+      }
+    },
+    {
+      "members": 32,
+      "kind": "group",
+      "first_ms": {
+        "n": 50,
+        "mean": 0.76,
+        "median": 0.68,
+        "p95": 1.24,
+        "max": 2.25
+      },
+      "last_ms": {
+        "n": 50,
+        "mean": 1.21,
+        "median": 1.11,
+        "p95": 1.71,
+        "max": 2.76
+      }
+    }
+  ]
+}
