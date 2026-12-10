@@ -1,6 +1,6 @@
 # LAN Chat: Design Document
 
-CSEN 503 Networks Project, Winter 2026 · Team: Member 1 · Member 2 · Member 3 · Member 4
+CSEN 503 Networks Project, Winter 2026 · Team: Yassin Khaled Ahmed Abdelaziz Elsetohy <span style="white-space:nowrap">(64-10815, T10)</span> · Baraa Khaled Mohamed Gad Mohamed <span style="white-space:nowrap">(64-12893, T12)</span> · Youssef Amr Fayek Saed Mohamed Ahmed <span style="white-space:nowrap">(64-23059, T11)</span> · Kenzy Ali Omar Ali <span style="white-space:nowrap">(64-10226, T23)</span>
 
 ## 1. Overview
 
